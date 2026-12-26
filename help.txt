@@ -1,0 +1,93 @@
+SHOPLEDGER – PROJECT HELP GUIDE
+===============================
+
+1. PROJECT OVERVIEW
+-------------------
+ShopLedger is a Node.js-based project organized into modules for handling different parts of a shop ledger system.
+
+2. PROJECT STRUCTURE
+--------------------
+
+shopledger-legacy-workshop/
+│
+├── data/               - Project data files
+├── lib/                - Core application modules
+│   ├── coupons.js      - Coupon-related logic
+│   ├── dates.js        - Date-related utilities
+│   ├── inventory.js    - Inventory-related logic
+│   ├── invoice.js      - Invoice-related logic
+│   ├── ledger.js       - Ledger-related logic
+│   ├── orders.js       - Order-related logic
+│   ├── pricing.js      - Pricing-related logic
+│   ├── reports.js      - Reporting logic
+│   ├── store.js        - Store-related logic
+│   └── tax.js          - Tax-related logic
+│
+├── public/             - Public assets
+├── routes/             - Application routes
+├── test/               - Test files
+├── .gitignore          - Files excluded from Git
+├── config.js           - Configuration settings
+├── package.json        - Project dependencies and scripts
+├── server.js           - Application entry point
+└── help.txt            - Project documentation
+
+3. INSTALLATION
+---------------
+Make sure Node.js and npm are installed.
+
+Check their versions:
+
+node --version
+npm --version
+
+Install project dependencies:
+
+npm install
+
+4. RUNNING THE PROJECT
+----------------------
+Start the application using the appropriate script defined in package.json.
+
+For example:
+
+npm start
+
+If no start script exists, check package.json for the available commands.
+
+5. TESTING
+----------
+Run the project's tests using the test script defined in package.json.
+
+For example:
+
+npm test
+
+6. GIT COMMANDS
+--------------
+Check modified files:
+
+git status
+
+Stage changes:
+
+git add .
+
+Commit changes:
+
+git commit -m "Update project"
+
+Push changes:
+
+git push
+
+7. TROUBLESHOOTING
+------------------
+- Run npm install if dependencies are missing.
+- Check package.json for available scripts.
+- Verify that the required environment variables are configured.
+- Read error messages carefully before changing code.
+- Run tests after making changes.
+
+END OF HELP FILE
+================
